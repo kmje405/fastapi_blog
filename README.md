@@ -1,4 +1,4 @@
-# FastAPI Blog
+# FastAPI Blog for Code In Place 2026 through Stanford University.
 
 A modern, full-featured blog application built with FastAPI, featuring user
 authentication, post management, and a responsive web interface.
@@ -260,14 +260,10 @@ details.
 - SQL injection protection via SQLAlchemy ORM
 - XSS protection through template escaping
 
-## Support
-
-For issues and questions:
-
-1. Check the [API documentation](http://localhost:8000/docs)
-2. Review the code comments and docstrings
-3. Open an issue on the repository
-
 ---
 
-Built with ❤️ using FastAPI and modern Python practices.
+Built with ❤️ using FastAPI and modern Python practices. This project was my
+final project for Code in Place 2026 through Stanford University. This point of
+this project was to learn more about backend web development with Python and I
+followed a wonderful tutorial by Corey Shafer. It's available on youtube and
+totally worth the effort.
