@@ -204,7 +204,7 @@ uv run python populate_db.py
 
 Profile pictures are automatically:
 
-- Resized to 150x150 pixels
+- Resized to 300x300 pixels
 - Converted to JPEG format
 - Stored in `media/profile_pics/`
 - Given unique filenames to prevent conflicts
