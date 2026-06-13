@@ -239,19 +239,6 @@ For production, consider migrating to PostgreSQL:
 In production, serve static files through a reverse proxy (nginx) or CDN for
 better performance.
 
-## Contributing
-
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Add tests if applicable
-5. Submit a pull request
-
-## License
-
-This project is licensed under the MIT License - see the LICENSE file for
-details.
-
 ## Security
 
 - Passwords are hashed using Argon2
