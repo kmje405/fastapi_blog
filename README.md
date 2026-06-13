@@ -114,14 +114,16 @@ fastapi_blog/
    cp .env.example .env
    ```
 
-   Edit `.env` and set your configuration:
+   Edit `.env` and set your secret key:
 
    ```env
    SECRET_KEY=your-secret-key-here
-   ALGORITHM=HS256
-   ACCESS_TOKEN_EXPIRE_MINUTES=30
-   MAX_UPLOAD_SIZE_BYTES=5242880
-   POSTS_PER_PAGE=10
+   ```
+
+   Generate a secure secret key:
+
+   ```bash
+   python -c "import secrets; print(secrets.token_urlsafe(32))"
    ```
 
 4. **Initialize the database** (optional - will be created automatically)
