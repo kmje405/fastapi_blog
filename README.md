@@ -16,8 +16,7 @@ authentication, post management, and a responsive web interface.
 
 - Create, read, update, and delete blog posts
 - Pagination support for post listings
-- User-specific post views
-- Rich text content support
+- User-specific posts
 
 ### 🎨 Frontend
 
